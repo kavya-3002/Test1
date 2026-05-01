@@ -133,7 +133,7 @@ function changeChartPeriod(period) {
             btn.classList.add('active');
         }
     });
-
+ 
     // Chart data for different periods
     const chartData = {
         daily: 'M0,120 Q50,110 100,90 T200,70 T300,50 T400,40',
